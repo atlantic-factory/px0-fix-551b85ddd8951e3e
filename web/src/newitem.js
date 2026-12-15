@@ -80,6 +80,7 @@ export function initNewItem() {
   $('#btn-new-file')?.addEventListener('click', () => promptNewItem('file'));
   $('#btn-new-folder')?.addEventListener('click', () => promptNewItem('dir'));
 
+  $('#modal-btn-close')?.addEventListener('click', closeNewItemModal);
   $('#modal-btn-cancel')?.addEventListener('click', closeNewItemModal);
   $('#modal-btn-ok')?.addEventListener('click', submitNewItem);
 
